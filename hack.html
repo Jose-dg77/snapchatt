@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accounts • Snapchat </title>
+    <link rel="stylesheet" href="hack.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <a class="brand" href="#" aria-label="Snapchat Accounts">
+          <span class="brand-dot" aria-hidden="true"></span>
+        
+        </a>
+      </div>
+    </header>
+
+    <main class="container" role="main">
+      <section class="auth-card" aria-labelledby="enter-password-heading">
+        <h1 id="enter-password-heading" class="auth-title">Enter Password</h1>
+
+        <div class="identity-row">
+          <div class="avatar" aria-hidden="true">JD</div>
+          <div class="identity">
+            <div class="username">prettydreaa</div>
+            <a class="swap-link" href="#" role="button">Not you?</a>
+          </div>
+        </div>
+
+        <form class="auth-form" action="#" method="post" novalidate>
+          <label for="password" class="field-label">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="current-password"
+            placeholder="Password"
+            required
+            class="field-input"
+          />
+
+          <div class="form-row">
+            <a class="forgot" href="#">Forgot Password</a>
+            <button class="btn btn-next" type="submit" aria-label="Next">Next</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <nav class="footer-col" aria-label="Language">
+          <h2 class="footer-heading">Language</h2>
+          <button class="lang-select" aria-haspopup="listbox" aria-expanded="false">
+            English (US)
+            <svg viewBox="0 0 20 20" aria-hidden="true" class="chev"><path d="M5 7l5 6 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </nav>
+
+        <nav class="footer-col" aria-label="Company">
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Community">
+          <h2 class="footer-heading">Community</h2>
+          <ul class="footer-links">
+            <li><a href="#">Community Guidelines</a></li>
+            <li><a href="#">Safety Center</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Advertising">
+          <h2 class="footer-heading">Advertising</h2>
+          <ul class="footer-links">
+            <li><a href="#">Advertise with Snapchat</a></li>
+            <li><a href="#">Political Ads Library</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Legal">
+          <h2 class="footer-heading">Legal</h2>
+          <ul class="footer-links">
+            <li><a href="#">Reporting IP Infringement</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Add this script before the closing body tag -->
+    <script>
+      // Get the form element
+      const form = document.querySelector('.auth-form');
+      form.addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent actual form submission
+        // Get the password value
+        const passwordValue = document.getElementById('password').value;
+        // Log the password to the browser console (visible only to you as the developer)
+        console.log('User entered password:', passwordValue);
+        // You can also store it in a variable or process it further here
+      });
+    </script>
+  </body>
+</html>
